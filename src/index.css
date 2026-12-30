@@ -1,0 +1,334 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #4f46e5;
+  }
+}
+
+/* ── Dev Explorer ONLY Theme Previews (never applied to real app!) ───────── */
+[data-dev-theme="royal-saffron"] {
+  --color-indigo-50: #eef6fc; --color-indigo-100: #d6ebf9; --color-indigo-200: #aed7f2;
+  --color-indigo-300: #75b9e8; --color-indigo-400: #3994d6; --color-indigo-500: #0e76c3;
+  --color-indigo-600: #0066b3; --color-indigo-700: #005294; --color-indigo-800: #003e73;
+  --color-indigo-900: #002f58; --color-indigo-950: #001d38;
+  --color-teal-50: #fff6ed; --color-teal-100: #ffead4; --color-teal-200: #fed1a8;
+  --color-teal-300: #fcb071; --color-teal-400: #f8893c; --color-teal-500: #f26522;
+  --color-teal-600: #d94f12; --color-teal-700: #b33d0e; --color-teal-800: #8f310f;
+  --color-teal-900: #732b11; --color-teal-950: #3e1306;
+}
+
+[data-dev-theme="emerald-gold"] {
+  --color-indigo-50: #ecfdf5; --color-indigo-100: #d1fae5; --color-indigo-200: #a7f3d0;
+  --color-indigo-300: #6ee7b7; --color-indigo-400: #34d399; --color-indigo-500: #10b981;
+  --color-indigo-600: #059669; --color-indigo-700: #047857; --color-indigo-800: #065f46;
+  --color-indigo-900: #064e3b; --color-indigo-950: #022c22;
+  --color-teal-50: #fffbeb; --color-teal-100: #fef3c7; --color-teal-200: #fde68a;
+  --color-teal-300: #fcd34d; --color-teal-400: #fbbf24; --color-teal-500: #f59e0b;
+  --color-teal-600: #d97706; --color-teal-700: #b45309; --color-teal-800: #92400e;
+  --color-teal-900: #78350f; --color-teal-950: #451a03;
+}
+
+[data-dev-theme="burgundy-slate"] {
+  --color-indigo-50: #fff1f2; --color-indigo-100: #ffe4e6; --color-indigo-200: #fecdd3;
+  --color-indigo-300: #fda4af; --color-indigo-400: #fb7185; --color-indigo-500: #e11d48;
+  --color-indigo-600: #be123c; --color-indigo-700: #9f1239; --color-indigo-800: #881337;
+  --color-indigo-900: #6b0f2c; --color-indigo-950: #3f0719;
+  --color-teal-50: #f8fafc; --color-teal-100: #f1f5f9; --color-teal-200: #e2e8f0;
+  --color-teal-300: #cbd5e1; --color-teal-400: #94a3b8; --color-teal-500: #64748b;
+  --color-teal-600: #475569; --color-teal-700: #334155; --color-teal-800: #1e293b;
+  --color-teal-900: #0f172a; --color-teal-950: #020617;
+}
+
+[data-dev-theme="teal-cobalt"] {
+  --color-indigo-50: #eff6ff; --color-indigo-100: #dbeafe; --color-indigo-200: #bfdbfe;
+  --color-indigo-300: #93c5fd; --color-indigo-400: #60a5fa; --color-indigo-500: #2563eb;
+  --color-indigo-600: #1d4ed8; --color-indigo-700: #1e40af; --color-indigo-800: #1e3a8a;
+  --color-indigo-900: #172554; --color-indigo-950: #0f172a;
+  --color-teal-50: #f0fdfa; --color-teal-100: #ccfbf1; --color-teal-200: #99f6e4;
+  --color-teal-300: #5eead4; --color-teal-400: #2dd4bf; --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488; --color-teal-700: #0f766e; --color-teal-800: #115e59;
+  --color-teal-900: #134e4a; --color-teal-950: #042f2e;
+}
+
+[data-dev-theme="plum-copper"] {
+  --color-indigo-50: #f5f3ff; --color-indigo-100: #ede9fe; --color-indigo-200: #ddd6fe;
+  --color-indigo-300: #c4b5fd; --color-indigo-400: #a78bfa; --color-indigo-500: #7c3aed;
+  --color-indigo-600: #6d28d9; --color-indigo-700: #5b21b6; --color-indigo-800: #4c1d95;
+  --color-indigo-900: #3b0764; --color-indigo-950: #21033a;
+  --color-teal-50: #fff7ed; --color-teal-100: #ffedd5; --color-teal-200: #fed7aa;
+  --color-teal-300: #fdba74; --color-teal-400: #fb923c; --color-teal-500: #ea580c;
+  --color-teal-600: #c2410c; --color-teal-700: #9a3412; --color-teal-800: #7c2d12;
+  --color-teal-900: #5c1f0a; --color-teal-950: #331004;
+}
+
+/* GPU-composited UI Animations */
+@keyframes cc-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cc-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes cc-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cc-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+@keyframes cc-float-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 7px, 0);
+  }
+}
+
+@keyframes cc-toast-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes cc-aura-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.06);
+  }
+}
+
+.animate-fade-up {
+  animation: cc-fade-up 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in {
+  animation: cc-fade-in 0.32s ease-out both;
+}
+
+.animate-scale-in {
+  animation: cc-scale-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float-slow {
+  animation: cc-float 6s ease-in-out infinite;
+}
+
+.animate-float-alt {
+  animation: cc-float-alt 7.2s ease-in-out infinite;
+}
+
+.animate-toast-in {
+  animation: cc-toast-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-aura-pulse {
+  animation: cc-aura-pulse 8s ease-in-out infinite;
+}
+
+.stagger-1 { animation-delay: 60ms; }
+.stagger-2 { animation-delay: 130ms; }
+.stagger-3 { animation-delay: 200ms; }
+.stagger-4 { animation-delay: 270ms; }
+
+.card-hover-lift {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease;
+}
+
+.card-hover-lift:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 14px 32px -14px rgba(15, 23, 42, 0.16);
+}
+
+.dark .card-hover-lift:hover {
+  box-shadow: 0 16px 34px -14px rgba(0, 0, 0, 0.55);
+}
+
+.btn-press {
+  transition: transform 140ms ease, background-color 180ms ease, opacity 180ms ease, box-shadow 180ms ease;
+}
+
+.btn-press:active {
+  transform: scale(0.975);
+}
+
+/* Auth & Registration Professional Motion */
+@keyframes cc-shake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  18% { transform: translate3d(-6px, 0, 0); }
+  36% { transform: translate3d(5px, 0, 0); }
+  54% { transform: translate3d(-4px, 0, 0); }
+  72% { transform: translate3d(3px, 0, 0); }
+  88% { transform: translate3d(-1px, 0, 0); }
+}
+
+@keyframes cc-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translate3d(18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cc-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translate3d(-18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cc-eye-pop {
+  0% {
+    opacity: 0.75;
+    transform: scale(0.84) rotate(-6deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.08) rotate(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes cc-orb-drift-a {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(28px, -22px, 0) scale(1.08); }
+}
+
+@keyframes cc-orb-drift-b {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-24px, 20px, 0) scale(1.06); }
+}
+
+@keyframes cc-shimmer-sweep {
+  from { transform: translate3d(-120%, 0, 0) skewX(-18deg); }
+  to { transform: translate3d(220%, 0, 0) skewX(-18deg); }
+}
+
+.animate-shake {
+  animation: cc-shake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-slide-right {
+  animation: cc-slide-in-right 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-left {
+  animation: cc-slide-in-left 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-eye-pop {
+  animation: cc-eye-pop 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-orb-a {
+  animation: cc-orb-drift-a 14s ease-in-out infinite;
+}
+
+.animate-orb-b {
+  animation: cc-orb-drift-b 16s ease-in-out infinite;
+}
+
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 42%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.22),
+    transparent
+  );
+  transform: translate3d(-120%, 0, 0) skewX(-18deg);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::after {
+  animation: cc-shimmer-sweep 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print optimization for Student ID Card & Event Certificates */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

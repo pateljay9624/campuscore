@@ -1,0 +1,6 @@
+{
+  "name": "Campus Connect Pro",
+  "description": "Cross-platform college and university event, notice, digital ID, and registration platform with offline PWA support and editable layered event poster studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
